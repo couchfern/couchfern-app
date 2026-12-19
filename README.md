@@ -1,6 +1,8 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.0 for Fire OS 6 or later.** This is an early preview. Playback on a Fire TV has not been verified. Vega OS cannot run this APK.
+**Test build 0.1.1 for Fire OS 6 or later.** This is an early preview. Playback on a Fire TV has not been verified. Vega OS cannot run this APK.
+
+If you have version 0.1.0, run Downloader again and choose **Update** when prompted. If the app stops on a screen with a short code, report that code and your Fire OS version. No account information is needed.
 
 Use Downloader code **9337910** or get [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk). The installed name is **Couch Fern (test)**. Only allow Downloader to install apps while installing this preview.
 
