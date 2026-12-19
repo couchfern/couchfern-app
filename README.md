@@ -1,14 +1,38 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.8 · Demo only**
+**Test build 0.1.10 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Update to 0.1.8
+## Update to 0.1.10
 
-1. Leave Couch Fern (test) installed. On 0.1.7, choose **Settings → Check for updates → Yes**. If prompted, allow Couch Fern (test) to install apps and press Back.
+1. Leave Couch Fern (test) installed. On 0.1.7 or 0.1.8, choose **Settings → Check for updates → Yes**. If prompted, allow Couch Fern (test) to install apps and press Back.
 2. For a first install, or if your TV blocks the in-app update, use Downloader code **9337910** or [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
-3. Confirm **Install** or **Update** on the Fire OS prompt, then **Open**. You can turn off the install permission afterward. Choose **Try demo** if setup appears. Check **Settings** for **Installed version 0.1.8**.
+3. Confirm **Install** or **Update** on the Fire OS prompt, then **Open**. You can turn off the install permission afterward. Choose **Try demo** if setup appears. Check **Settings** for **Installed version 0.1.10**.
+
+## Check the remote
+
+1. Switch from **Guide** to **Live TV**. The highlight should move into Live TV without flashing a blank screen or jumping to Home. Try Movies, Series and Catch-up too.
+2. Choose **All channels** and press Select on a channel. Its preview should start with the same row highlighted. Press Select again for full screen, then Back to return to that row.
+3. To reach Home, move left to the sidebar and press Up from Live TV.
+
+## Read short shows in the Guide
+
+Highlight a short show to read the title and times below the grid. Narrow slots show a duration or a small marker. A partial slot can continue beyond the visible window. Hold Select for the same action menu as before.
+
+For supported server guides, a gap in the current listing triggers a check of the same channel's short schedule. A channel can still have no listings if the provider supplies none.
+
+## Check live playback
+
+Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live TV** on for the first check. Watch a channel through several changes of scene. Check that playback resumes in sequence if the stream briefly stalls.
+
+- On supported HLS channels, Couch Fern uses the stream's segment length to choose a playback buffer, targeting 10 to 30 seconds when enough video is available. Longer segments can mean a longer delay behind live.
+- After a pause, the TV player keeps your place when the media is still available. To catch up yourself, open the player controls and select **Go live**. Media that the source never supplied or that has expired cannot be recovered.
+- For server logins, selecting **MPEG-TS** now plays that format even with rewind enabled. In this mode you lose rewind and the Live TV record button. Existing recordings continue. The Guide can still schedule recordings on supported HLS channels.
+
+## Check the new update screen
+
+Once 0.1.10 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
@@ -19,7 +43,7 @@ For Fire OS 6 or later on devices that support Android apps. This APK does not r
 
 The Guide changes have passed simulated remote tests. Playback and recording on a physical Fire TV still need confirmation.
 
-## Test the new TV keyboard
+## Test the TV keyboard
 
 Use made-up text only. Leave out account details and real playlist links.
 
@@ -32,11 +56,11 @@ Use made-up text only. Leave out account details and real playlist links.
 ## Get the next update from Couch Fern
 
 1. Open **Settings → Check for updates**. From **Refresh all**, press Up once. If you already have the latest build, the app will say so.
-2. When an update is available, choose **Yes** to download it or **No** to skip it. Couch Fern checks the download against GitHub's SHA-256 digest and checks the package, version and signing certificate.
+2. When an update is available, choose **Yes, update** to download it or **Not now** to skip it. Couch Fern checks the download against GitHub's SHA-256 digest and checks the package, version and signing certificate.
 3. If prompted, choose **Open settings** and allow **Couch Fern (test)** to install apps. Press Back to return. On some TVs, open **Settings → My Fire TV → Developer Options → Install unknown apps** yourself, then check again.
 4. Confirm **Install** or **Update** on the system prompt. You can turn off Couch Fern's install permission afterward.
 
-Checks run only when you select the button. If your TV blocks installation from Couch Fern, Downloader code **9337910** is still available. The keyboard and update flow need testing on physical Fire TV devices.
+Checks run only when you select the button. If your TV blocks installation from Couch Fern, Downloader code **9337910** is still available. The new playback behavior and redesigned screens still need testing on physical Fire TV devices.
 
 ## Try the demo
 
