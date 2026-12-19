@@ -1,15 +1,28 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.3 for Fire OS 6 or later.** This is an early preview. Playback on a Fire TV has not been verified. Vega OS cannot run this APK.
+**Test build 0.1.4 · Demo only**  
+For Fire OS 6 or later. Vega OS cannot run this APK. Playback on a Fire Stick is still being tested.
 
-If you saw **L21 / J10** on version 0.1.2, leave the app installed. Enter the Downloader code again, choose **Update** (or **Install** on a new device), then **Open**. Look for **Couch Fern 0.1.3** before the player starts. If it closes, reopen it once. Report any short code shown and your Fire OS version. If there is no code, say whether you saw the version screen.
+## Install or update
 
-The launcher can show the last startup stage and an Android exit reason when available. These diagnostics stay on the device. No account details or logs are needed.
+1. Enter **9337910** in Downloader or get [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+2. Choose **Update** if you already have Couch Fern (test). Otherwise choose **Install**. Keep your existing app and data in place.
+3. Choose **Open**. Only allow Downloader to install apps while installing this preview.
 
-Use Downloader code **9337910** or get [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk). The installed name is **Couch Fern (test)**. Only allow Downloader to install apps while installing this preview.
+## Try it on your TV
 
-**Use the demo only.** Do not enter a personal service login or playlist. To try the demo, choose **Add your service > Server login**. Enter `http://demo.invalid` for the server, `demo` for the username and `demo-pass` for the password. Choose **Test and save**.
+On **Add your service**, press Select on **Try demo**. On Home, choose **Live TV**, then select a sample channel. After you save the demo, the next fresh launch opens Home.
 
-This development build uses a test signing key and a separate app ID. The final app will install separately. Settings and recordings will not transfer. The app includes no TV subscription or channels.
+Use only the built-in demo. Do not enter personal account details or a playlist. The demo uses public sample streams and requires internet access for playback.
+
+To check the remote, press Right from **Try demo** to **Server login**. Press Down to reach **Name**, **Server address**, **Username**, and **Password** in order. Select a field to request the keyboard. Left and Right switch between login methods while a tab is focused.
+
+## What changed
+
+The setup form fits on one TV screen. Normal startup skips the version and diagnostic screens. The TV icon has a transparent background, though Fire TV may still add padding around sideloaded icons.
+
+If startup fails, reopen the app once. Report only the short error code and Fire OS version. Do not send credentials or logs.
+
+This preview uses a test signing key and a separate app ID. The final app will install separately. Settings and recordings will not transfer. No TV subscription is included.
 
 [License](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
