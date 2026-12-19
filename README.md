@@ -1,28 +1,31 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.4 · Demo only**  
-For Fire OS 6 or later. Vega OS cannot run this APK. Playback on a Fire Stick is still being tested.
+**Test build 0.1.5 · Demo only**
+
+Use a Fire OS 6 or later device that supports Android apps. This APK does not run on Vega OS.
 
 ## Install or update
 
-1. Enter **9337910** in Downloader or get [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
-2. Choose **Update** if you already have Couch Fern (test). Otherwise choose **Install**. Keep your existing app and data in place.
-3. Choose **Open**. Only allow Downloader to install apps while installing this preview.
+1. In Downloader, enter **9337910** or download [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+2. Wait for the Fire OS installer to appear. If it opens automatically, skip Downloader’s Install button.
+3. Choose **Update** to keep your existing test app and data, or **Install** for a first install. Then choose **Open**. Only allow Downloader to install apps while installing this preview.
 
-## Try it on your TV
+## Try the demo
 
-On **Add your service**, press Select on **Try demo**. On Home, choose **Live TV**, then select a sample channel. After you save the demo, the next fresh launch opens Home.
+Choose **Try demo** on the setup screen. From Home, open **Live TV**. Select a channel to start the preview. Select the same channel again for full screen. Press Back to close any controls, then Back to return to the preview.
 
-Use only the built-in demo. Do not enter personal account details or a playlist. The demo uses public sample streams and requires internet access for playback.
+Use only the built-in demo. Do not enter your own account information or playlist. The sample streams require an internet connection. No channels or subscriptions are provided with the app.
 
-To check the remote, press Right from **Try demo** to **Server login**. Press Down to reach **Name**, **Server address**, **Username**, and **Password** in order. Select a field to request the keyboard. Left and Right switch between login methods while a tab is focused.
+## What to check
 
-## What changed
+- **Keyboard** — Select opens a field. Next and Previous move between fields. Back should close the keyboard and keep your text. At the last field, Done should highlight **Test and save** without saving automatically.
+- **Playback** — Check that the picture keeps moving when you return from full screen and when you change channels. The Fire TV preview workaround still needs testing on physical devices.
+- **Navigation** — Home and Live TV have simpler layouts. The Guide fills the screen. On Live TV, highlight a channel and press Right to reach its star and the preview panel. Select **Now** or **Next** to read the program details. The Menu button also offers channel actions.
+- **Channel art** — Where a channel has no usable picture, a short name appears in its place. Unavailable Record controls are hidden. This test adds no cloud recording.
 
-The setup form fits on one TV screen. Normal startup skips the version and diagnostic screens. The TV icon has a transparent background, though Fire TV may still add padding around sideloaded icons.
+If something goes wrong, report the Fire OS version and the last button pressed. Include any short error code. Leave out account information and logs.
 
-If startup fails, reopen the app once. Report only the short error code and Fire OS version. Do not send credentials or logs.
-
-This preview uses a test signing key and a separate app ID. The final app will install separately. Settings and recordings will not transfer. No TV subscription is included.
+This preview uses a test signing key and a separate app ID. The final app will install separately. Settings and recordings will not transfer.
 
 [License](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
+
