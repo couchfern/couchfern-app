@@ -1,14 +1,22 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.10 · Demo only**
+**Test build 0.1.11 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Update to 0.1.10
+## Update to 0.1.11
 
-1. Leave Couch Fern (test) installed. On 0.1.7 or 0.1.8, choose **Settings → Check for updates → Yes**. If prompted, allow Couch Fern (test) to install apps and press Back.
+1. Leave Couch Fern (test) installed. Open **Settings → Check for updates** and choose **Yes, update** (or **Yes** on older versions). If prompted, allow Couch Fern (test) to install apps and press Back.
 2. For a first install, or if your TV blocks the in-app update, use Downloader code **9337910** or [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
-3. Confirm **Install** or **Update** on the Fire OS prompt, then **Open**. You can turn off the install permission afterward. Choose **Try demo** if setup appears. Check **Settings** for **Installed version 0.1.10**.
+3. Confirm **Install** or **Update** on the Fire OS prompt, then **Open**. You can turn off the install permission afterward. Choose **Try demo** if setup appears. Check **Settings** for **Installed version 0.1.11**.
+
+## Check the first few seconds of a channel
+
+Choose **Try demo** and leave **Rewind live TV** on. In **Live TV**, select a channel and watch the preview for 15 seconds. Press Select again for full screen, then switch channels with Down and watch another 15 seconds.
+
+If a channel starts with only one video segment available for rewind, the player gives the next playlist refresh about a second of extra time. Channels with more than one segment ready start as before. A brief wait between segments no longer flashes a second spinner. A longer interruption still shows the reconnect status.
+
+This change passed local playback tests. Real streams and Fire TV devices can behave differently.
 
 ## Check the remote
 
@@ -32,7 +40,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.10 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.11 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
