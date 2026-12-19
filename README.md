@@ -1,14 +1,38 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.11 · Demo only**
+**Test build 0.1.13 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Update to 0.1.11
+## Update to 0.1.13
 
 1. Leave Couch Fern (test) installed. Open **Settings → Check for updates** and choose **Yes, update** (or **Yes** on older versions). If prompted, allow Couch Fern (test) to install apps and press Back.
 2. For a first install, or if your TV blocks the in-app update, use Downloader code **9337910** or [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
-3. Confirm **Install** or **Update** on the Fire OS prompt, then **Open**. You can turn off the install permission afterward. Choose **Try demo** if setup appears. Check **Settings** for **Installed version 0.1.11**.
+3. Confirm **Install** or **Update** on the Fire OS prompt, then **Open**. You can turn off the install permission afterward. Choose **Try demo** if setup appears. Check **Settings** for **Installed version 0.1.13**.
+
+## Find a live channel or a show airing now
+
+- In **Live TV**, select **Search** directly below **All channels**.
+- In **Guide**, select **Search** at the top right. Far down the grid, hold Select on a channel or show and choose **Search** from the menu.
+- Use the remote to type a channel name, number or part of a current show’s title. The keyboard previews matches. Select **Search** to filter the channel list or Guide. Select a result to watch as usual.
+- **Back** closes the keyboard without changing your previous search. **Clear** or **Back** from the results restores the channel list.
+
+Search covers channels available in your current mode, including across channel groups. The search text stays on your device. For missing schedules, Couch Fern can request a limited guide download from your service. If listings are incomplete, you can still search channel names and numbers. Movies and Series remain separate for on-demand titles.
+
+## Choose channels for Kids mode
+
+1. Open **Settings → Kids mode → Choose channels**. Select individual live channels or use **Allow group** to select the current channels in a group. Review the choices before saving.
+2. From the channel list, press Right to reach **Save channels**. Enter the same four-digit parent PIN twice. Keep your PIN safe. There is no email reset.
+3. Kids mode opens with the approved channels. Check Home and try searching in Live TV and Guide. Movies, series, catch-up, recordings and account settings stay hidden.
+4. To return to your full account, choose **Settings → Exit kids mode** and enter the PIN. You can then edit the channel list, change the PIN or remove Kids mode in Settings. Choose **Start kids mode** before handing over the remote. Kids mode also returns when you leave or restart the app.
+
+The PIN and channel list apply to this installation. New channels need approval, even in a group you chose. Channels marked as adult or in a recognized adult category are excluded. Programs can change on a live channel, and providers can mislabel channels. Choose channels you trust. These controls only apply inside Couch Fern.
+
+## Choose a saved server
+
+On the **Server login** form, open **Servers** beside the address to pick a saved server or enter an address manually. To remember a shortcut, enter a name and a server address once, open **Servers** and choose **Set default**. Future sign-in forms will fill in the name and address on that device. Enter the username and password separately. Use **Forget default** to remove the shortcut. This leaves any saved accounts in place.
+
+The demo includes no private server preset. Use **Try demo** for playback. These controls have passed simulated remote tests and still need a physical Fire TV test.
 
 ## Check the first few seconds of a channel
 
@@ -40,7 +64,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.11 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.13 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
