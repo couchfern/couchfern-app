@@ -1,8 +1,8 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.2 for Fire OS 6 or later.** This is an early preview. Playback on a Fire TV has not been verified. Vega OS cannot run this APK.
+**Test build 0.1.3 for Fire OS 6 or later.** This is an early preview. Playback on a Fire TV has not been verified. Vega OS cannot run this APK.
 
-Download a fresh copy and choose **Install** (or **Update** if the app is still installed), then **Open**. Look for **Couch Fern 0.1.2** before the player starts. If it closes, reopen it once. Report any short code shown and your Fire OS version. If there is no code, say whether you saw the version screen.
+If you saw **L21 / J10** on version 0.1.2, leave the app installed. Enter the Downloader code again, choose **Update** (or **Install** on a new device), then **Open**. Look for **Couch Fern 0.1.3** before the player starts. If it closes, reopen it once. Report any short code shown and your Fire OS version. If there is no code, say whether you saw the version screen.
 
 The launcher can show the last startup stage and an Android exit reason when available. These diagnostics stay on the device. No account details or logs are needed.
 
