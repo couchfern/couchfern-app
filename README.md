@@ -1,14 +1,21 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.13 · Demo only**
+**Test build 0.1.16 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Update to 0.1.13
+## Install 0.1.16
 
-1. Leave Couch Fern (test) installed. Open **Settings → Check for updates** and choose **Yes, update** (or **Yes** on older versions). If prompted, allow Couch Fern (test) to install apps and press Back.
-2. For a first install, or if your TV blocks the in-app update, use Downloader code **9337910** or [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
-3. Confirm **Install** or **Update** on the Fire OS prompt, then **Open**. You can turn off the install permission afterward. Choose **Try demo** if setup appears. Check **Settings** for **Installed version 0.1.13**.
+1. Keep **Couch Fern (test)** and its data on the TV. If an earlier in-app update ended with **Done** and left your version unchanged, use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+2. Check that Fire TV identifies **Couch Fern (test)**. Select **Install** or **Update**. Open Couch Fern from the apps list if there is no **Open** button.
+3. Open **Users**. If you see only **+ Add user**, set up the first administrator yourself before handing over the remote. If you previously set up Kids mode, select **Parent** with your existing PIN or choose **Kids**.
+4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.16**. If you need to set up a service, you can choose **Try demo**.
+
+## Verify an in-app update
+
+The version installed at the start of an update controls the installation. This build of Couch Fern sends the verified app directly to a Fire TV installation session. You still confirm the update on the TV. Check the installed version after reopening Couch Fern. Each TV updates separately.
+
+If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The new update flow still needs a physical Fire TV test from 0.1.16 to a later build.
 
 ## Find a live channel or a show airing now
 
@@ -17,16 +24,19 @@ For Fire OS 6 or later on devices that support Android apps. This APK does not r
 - Use the remote to type a channel name, number or part of a current show’s title. The keyboard previews matches. Select **Search** to filter the channel list or Guide. Select a result to watch as usual.
 - **Back** closes the keyboard without changing your previous search. **Clear** or **Back** from the results restores the channel list.
 
-Search covers channels available in your current mode, including across channel groups. The search text stays on your device. For missing schedules, Couch Fern can request a limited guide download from your service. If listings are incomplete, you can still search channel names and numbers. Movies and Series remain separate for on-demand titles.
+Search covers channels available for your user, including across channel groups. The search text stays on your device. For missing schedules, Couch Fern can request a limited guide download from your service. If listings are incomplete, you can still search channel names and numbers. Movies and Series remain separate for on-demand titles.
 
-## Choose channels for Kids mode
+## Set up users on this TV
 
-1. Open **Settings → Kids mode → Choose channels**. Select individual live channels or use **Allow group** to select the current channels in a group. Review the choices before saving.
-2. From the channel list, press Right to reach **Save channels**. Enter the same four-digit parent PIN twice. Keep your PIN safe. There is no email reset.
-3. Kids mode opens with the approved channels. Check Home and try searching in Live TV and Guide. Movies, series, catch-up, recordings and account settings stay hidden.
-4. To return to your full account, choose **Settings → Exit kids mode** and enter the PIN. You can then edit the channel list, change the PIN or remove Kids mode in Settings. Choose **Start kids mode** before handing over the remote. Kids mode also returns when you leave or restart the app.
+1. Choose **+ Add user**. Enter your name and keep **Administrator** checked for the first user. Enter the same four-digit PIN twice. Keep it safe. There is no email reset. Administrators share this PIN and can manage the entire account.
+2. Open **Settings → Manage users → Add user** or use **+ Add user** on the Users screen with the PIN. Enter a name and select **Kids**, **Guest** or **Administrator**. Scroll to see more users.
+3. For Kids or Guest, choose individual live channels or select a group. Review your choices before saving. Press Right from the list to reach **Save channels**. You can edit the list later, including clearing it to block all channels.
+4. Choose **Watch** beside the user you want to hand the remote to. This makes that user the only one who can enter without the PIN. The first restricted user is unlocked by default. Check the name on Home before handing over the remote. To change viewers, use **Home → Switch user**.
+5. When you reopen the app, choose a user again. Locked users and **+ Add user** require the administrator PIN. An administrator can rename users, change the PIN and remove additional users in **Settings → Manage users**.
 
-The PIN and channel list apply to this installation. New channels need approval, even in a group you chose. Channels marked as adult or in a recognized adult category are excluded. Programs can change on a live channel, and providers can mislabel channels. Choose channels you trust. These controls only apply inside Couch Fern.
+Users share the saved services on this installation. Each user has separate favorites and viewing history. Kids and Guests see approved live channels in Home, Guide, Live TV and search. They cannot change account settings or access movies, series, catch-up or recordings. Existing Kids mode settings carry over as Parent and Kids.
+
+New channels need approval, even in a group you selected. Channels marked as adult or in recognized adult categories are excluded. Providers can mislabel channels and live programming can change. Choose channels you trust. These controls apply inside Couch Fern on this TV only.
 
 ## Choose a saved server
 
@@ -64,7 +74,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.13 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.16 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
@@ -92,7 +102,7 @@ Use made-up text only. Leave out account details and real playlist links.
 3. If prompted, choose **Open settings** and allow **Couch Fern (test)** to install apps. Press Back to return. On some TVs, open **Settings → My Fire TV → Developer Options → Install unknown apps** yourself, then check again.
 4. Confirm **Install** or **Update** on the system prompt. You can turn off Couch Fern's install permission afterward.
 
-Checks run only when you select the button. If your TV blocks installation from Couch Fern, Downloader code **9337910** is still available. The new playback behavior and redesigned screens still need testing on physical Fire TV devices.
+Couch Fern only contacts GitHub when you choose to check for updates. If your TV blocks installation from Couch Fern, Downloader code **9337910** is still available. 
 
 ## Try the demo
 
@@ -103,4 +113,5 @@ If something goes wrong, report the installed version, Fire OS version, last but
 This preview uses a test signing key and a separate app ID. The final app will install separately. Settings and recordings will not transfer to the final app.
 
 [License](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
+
 
