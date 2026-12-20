@@ -1,15 +1,30 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.19 · Demo only**
+**Test build 0.1.20 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Install 0.1.19
+## Install 0.1.20
 
-1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.18, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.19, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
 2. Check that Fire TV identifies **Couch Fern (test)**. Select **Install** or **Update**. Open Couch Fern from the apps list if there is no **Open** button.
 3. If the **Users** screen shows only **+ Add user**, set up the first administrator yourself before handing over the remote. If you previously set up Kids mode, select **Parent** with your existing PIN or choose **Kids**.
-4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.19**. If you need to set up a service, you can choose **Try demo**.
+4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.20**. If you need to set up a service, you can choose **Try demo**.
+
+## Move through a long channel list
+
+- In **Guide**, press **Back** once from a channel or show to reach the group selector, such as **All channels**. Move right for **Earlier**, **Now**, **Later** or **Search**. Press **Down** to return to your spot. Press **Back** again from the controls to leave the grid.
+- In **Live TV**, press **Back** from the channel list to reach its group. Press **Right** to return to the highlighted channel. Browsing leaves your current preview playing.
+- In either list, hold **Select** on a channel to choose **Jump to top** or **Jump to channel**. Enter a channel number with the on-screen keypad. Jumps stay within the current list and respect profile restrictions. In Guide, **Go to current time** keeps the same channel.
+- **Back** closes an open menu or keyboard first. From search results it clears the search. In full screen it closes player controls before returning to the previous view.
+
+## Find something to watch on Home
+
+Administrator profiles see a clock and a featured live show when listings are available. Select **Watch now** to start playback. Browsing Home does not start a stream. **Trending for you** uses repeat viewing on this profile over the past seven days. Identical rows share a single heading and a trending label.
+
+Select a show in **Coming up next** for details, a reminder or a recording if supported. Reminders appear on this TV while Couch Fern is open on the same profile, about a minute before the show or at the start if you set one in the final minute. They do not wake the TV. Recordings still use local storage.
+
+Kids and Guest profiles keep their approved channel lists. These changes have been tested with simulated remotes and sample listings. Physical Fire TV testing is still needed.
 
 ## Choose a server
 
@@ -25,7 +40,7 @@ Home and Settings no longer show how many server connections are in use. Your se
 
 The version installed at the start of an update controls the installation. This build of Couch Fern sends the verified app directly to a Fire TV installation session. You still confirm the update on the TV. Check the installed version after reopening Couch Fern. Each TV updates separately.
 
-If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.18 to 0.1.19 still needs a physical Fire TV test.
+If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.19 to 0.1.20 still needs a physical Fire TV test.
 
 ## Manage temporary storage
 
@@ -93,7 +108,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.19 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.20 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
@@ -121,7 +136,7 @@ Use made-up text only. Leave out account details and real playlist links.
 3. If prompted, choose **Open settings** and allow **Couch Fern (test)** to install apps. Press Back to return. On some TVs, open **Settings → My Fire TV → Developer Options → Install unknown apps** yourself, then check again.
 4. Confirm **Install** or **Update** on the system prompt. You can turn off Couch Fern's install permission afterward.
 
-Couch Fern only contacts GitHub when you choose to check for updates. If your TV blocks installation from Couch Fern, Downloader code **9337910** is still available. 
+Couch Fern only contacts GitHub when you choose to check for updates. If your TV blocks installation from Couch Fern, Downloader code **9337910** is still available.
 
 ## Try the demo
 
@@ -132,5 +147,3 @@ If something goes wrong, report the installed version, Fire OS version, last but
 This preview uses a test signing key and a separate app ID. The final app will install separately. Settings and recordings will not transfer to the final app.
 
 [License](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.txt)
-
-
