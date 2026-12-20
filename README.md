@@ -1,21 +1,31 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.16 · Demo only**
+**Test build 0.1.17 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Install 0.1.16
+## Install 0.1.17
 
-1. Keep **Couch Fern (test)** and its data on the TV. If an earlier in-app update ended with **Done** and left your version unchanged, use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.16, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
 2. Check that Fire TV identifies **Couch Fern (test)**. Select **Install** or **Update**. Open Couch Fern from the apps list if there is no **Open** button.
 3. Open **Users**. If you see only **+ Add user**, set up the first administrator yourself before handing over the remote. If you previously set up Kids mode, select **Parent** with your existing PIN or choose **Kids**.
-4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.16**. If you need to set up a service, you can choose **Try demo**.
+4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.17**. If you need to set up a service, you can choose **Try demo**.
 
 ## Verify an in-app update
 
 The version installed at the start of an update controls the installation. This build of Couch Fern sends the verified app directly to a Fire TV installation session. You still confirm the update on the TV. Check the installed version after reopening Couch Fern. Each TV updates separately.
 
-If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The new update flow still needs a physical Fire TV test from 0.1.16 to a later build.
+If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.16 to 0.1.17 still needs a physical Fire TV test.
+
+## Manage temporary storage
+
+Open an administrator profile and go to **Settings → Playback → Rewind live TV**. The row shows how much space recent live video uses and how much space is free when you open Settings.
+
+- **On** keeps a short replay for pause, rewind and instant recording on supported channels. This build targets 64 MB across active streams, so the rewind window can be shorter. The newest three complete segments per stream and video being downloaded can temporarily take more space. A new rewind session needs at least 1 GB free.
+- **Off** saves space when you next tune a channel. You lose live pause, rewind and instant recording in Live TV. You can still schedule supported shows from the Guide. Saved recordings remain on the TV.
+- Couch Fern releases unused replay files when you leave and keeps files needed for active recordings. On startup, it removes interrupted update downloads and clears cached web resources when space is low.
+
+If an update reports code 6, stop playback and finish any recordings. In Fire TV **Settings → Applications → Manage Installed Applications**, select the app and choose **Clear cache**. Check free space and retry the update. Avoid **Clear data** unless you intend to reset the app. It can erase saved services, users, PINs, favorites and local recordings.
 
 ## Find a live channel or a show airing now
 
@@ -74,7 +84,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.16 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.17 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
