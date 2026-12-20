@@ -1,15 +1,23 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.20 · Demo only**
+**Test build 0.1.21 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Install 0.1.20
+## Install 0.1.21
 
-1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.19, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.20, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
 2. Check that Fire TV identifies **Couch Fern (test)**. Select **Install** or **Update**. Open Couch Fern from the apps list if there is no **Open** button.
 3. If the **Users** screen shows only **+ Add user**, set up the first administrator yourself before handing over the remote. If you previously set up Kids mode, select **Parent** with your existing PIN or choose **Kids**.
-4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.20**. If you need to set up a service, you can choose **Try demo**.
+4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.21**. If you need to set up a service, you can choose **Try demo**.
+
+## Keep your saved login when reopening Couch Fern
+
+In 0.1.20, leaving the app after your first sign-in could bring back the setup form even when the TV had saved your login. Version 0.1.21 checks the saved services when you return. It keeps your existing profiles and PIN choices. If the TV cannot read your services, wait 30 seconds and choose **Try again** on Home.
+
+If you are still on 0.1.20 and the setup form appears unexpectedly, finish any recordings. Go to **Fire TV Settings → Applications → Manage Installed Applications → Couch Fern (test)**, choose **Force stop**, then **Launch application**. Check for the saved service before entering it again. Repeating setup can add a duplicate. Keep the app installed and leave its data intact.
+
+This fix passed simulated tests with shared logins on two TVs, an unlocked administrator, locked and restricted profiles, and interrupted loading. A physical Fire TV test is still needed. Your provider still sets the rules for simultaneous streams.
 
 ## Move through a long channel list
 
@@ -40,7 +48,7 @@ Home and Settings no longer show how many server connections are in use. Your se
 
 The version installed at the start of an update controls the installation. This build of Couch Fern sends the verified app directly to a Fire TV installation session. You still confirm the update on the TV. Check the installed version after reopening Couch Fern. Each TV updates separately.
 
-If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.19 to 0.1.20 still needs a physical Fire TV test.
+If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.20 to 0.1.21 still needs a physical Fire TV test.
 
 ## Manage temporary storage
 
@@ -108,7 +116,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.20 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.21 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
