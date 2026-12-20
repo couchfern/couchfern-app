@@ -1,15 +1,15 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.27 · Demo only**
+**Test build 0.1.28 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Install 0.1.27
+## Install 0.1.28
 
-1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.26, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.27, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
 2. Check that Fire TV identifies **Couch Fern (test)**. Select **Install** or **Update**. Open Couch Fern from the apps list if there is no **Open** button.
 3. If the **Users** screen shows only **+ Add user**, set up the first administrator yourself before handing over the remote. If you previously set up Kids mode, select **Parent** with your existing PIN or choose **Kids**.
-4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.27**. If you need to set up a service, you can choose **Try demo**.
+4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.28**. If you need to set up a service, you can choose **Try demo**.
 
 ## Gridiron football replays
 
@@ -34,13 +34,15 @@ Playback and the next queued part start automatically when the provider supports
 
 ### How the replay catalog updates
 
-This build starts with 6,843 listings and 3,893 replay choices across 1,492 listings as of December 20, 2026. Each part of a split game counts as one choice. A listing may have several links from the same provider. Links can expire or be unavailable. No game videos are stored in the APK.
+The app includes a December 20, 2026 catalog of 6,843 listings. Of those, 1,492 have at least one replay link. The 3,895 choices include individual parts, different resolutions and alternate editions. They do not represent 3,895 separate games or a guarantee that each link plays. The APK contains no game videos.
 
-With an administrator profile, the TV checks public NFL and college listings about every 30 minutes while Gridiron or Home stays open. It also rotates through other football sections. These checks cover a few games at a time. When you open a game with a recognized listing, the TV can check its source links in the background and add choices without leaving the game. It can take several seconds. Starting playback takes priority. A failed check keeps the saved links available.
+With an administrator profile, Couch Fern checks for a new Gridiron catalog on GitHub about every 30 minutes while Home or Gridiron is open and playback is idle. The included catalog opens immediately. A successful refresh can add games or retire links without an app update. If **Catalog updated** appears, select **Gridiron** again to see the changes. **Gridiron checked** shows the time of the published catalog. **Saved catalog** means the app is using a previous copy.
 
-These checks use the TV's internet connection. No GitHub login, PC or TV service credentials are required. The TV contacts public listing sites, which can see its network address. Selecting a replay contacts the chosen provider. Links marked **Provider page** require your selection. Some Dailymotion replays open on the provider’s own page.
+If the feed is unavailable or more than four hours old, the TV can check a few public listing pages directly. Opening a game can also trigger a check for more replay links. Give the screen a few seconds to update. A full replay and a condensed edition have separate buttons. When a server offers two labeled resolutions, you can see both. Numbered alternatives without a stated resolution keep their original server number and show **(1)** or **(2)**.
 
-The provider controls ads, playback quality, buffering and access. Use only content you have permission to watch. Avoid entering passwords or payment details into third-party players.
+The TV uses its internet connection to reach GitHub, public listing sites and replay providers. Those services can see its network address. No GitHub login, computer or TV service credentials are needed. Select a link marked **Provider page** to open the provider's own player. Only watch content you have permission to access.
+
+The provider controls ads, playback quality, buffering and access. Avoid entering passwords or payment details into third-party players.
 
 ### Try a game with multiple servers
 
@@ -95,7 +97,7 @@ Home and Settings no longer show how many server connections are in use. Your se
 
 The version installed at the start of an update controls the installation. This build of Couch Fern sends the verified app directly to a Fire TV installation session. You still confirm the update on the TV. Check the installed version after reopening Couch Fern. Each TV updates separately.
 
-If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.26 to 0.1.27 still needs a physical Fire TV test.
+If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.27 to 0.1.28 still needs a physical Fire TV test.
 
 ## Manage temporary storage
 
@@ -163,7 +165,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.27 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.28 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
@@ -191,7 +193,7 @@ Use made-up text only. Leave out account details and real playlist links.
 3. If prompted, choose **Open settings** and allow **Couch Fern (test)** to install apps. Press Back to return. On some TVs, open **Settings → My Fire TV → Developer Options → Install unknown apps** yourself, then check again.
 4. Confirm **Install** or **Update** on the system prompt. You can turn off Couch Fern's install permission afterward.
 
-Couch Fern only contacts GitHub when you choose to check for updates. If your TV blocks installation from Couch Fern, Downloader code **9337910** is still available.
+Couch Fern checks GitHub for app updates when you choose this option. Gridiron checks for catalog updates separately in the background. If your TV blocks installation from Couch Fern, Downloader code **9337910** is still available.
 
 ## Try the demo
 
