@@ -1,21 +1,23 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.17 · Demo only**
+**Test build 0.1.18 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Install 0.1.17
+## Install 0.1.18
 
-1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.16, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.17, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
 2. Check that Fire TV identifies **Couch Fern (test)**. Select **Install** or **Update**. Open Couch Fern from the apps list if there is no **Open** button.
-3. Open **Users**. If you see only **+ Add user**, set up the first administrator yourself before handing over the remote. If you previously set up Kids mode, select **Parent** with your existing PIN or choose **Kids**.
-4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.17**. If you need to set up a service, you can choose **Try demo**.
+3. If the **Users** screen shows only **+ Add user**, set up the first administrator yourself before handing over the remote. If you previously set up Kids mode, select **Parent** with your existing PIN or choose **Kids**.
+4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.18**. If you need to set up a service, you can choose **Try demo**.
+
+Home and Settings no longer show how many server connections are in use. Your service still controls its connection limit.
 
 ## Verify an in-app update
 
 The version installed at the start of an update controls the installation. This build of Couch Fern sends the verified app directly to a Fire TV installation session. You still confirm the update on the TV. Check the installed version after reopening Couch Fern. Each TV updates separately.
 
-If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.16 to 0.1.17 still needs a physical Fire TV test.
+If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.17 to 0.1.18 still needs a physical Fire TV test.
 
 ## Manage temporary storage
 
@@ -36,13 +38,18 @@ If an update reports code 6, stop playback and finish any recordings. In Fire TV
 
 Search covers channels available for your user, including across channel groups. The search text stays on your device. For missing schedules, Couch Fern can request a limited guide download from your service. If listings are incomplete, you can still search channel names and numbers. Movies and Series remain separate for on-demand titles.
 
-## Set up users on this TV
+## Choose when to ask for a PIN
 
-1. Choose **+ Add user**. Enter your name and keep **Administrator** checked for the first user. Enter the same four-digit PIN twice. Keep it safe. There is no email reset. Administrators share this PIN and can manage the entire account.
-2. Open **Settings → Manage users → Add user** or use **+ Add user** on the Users screen with the PIN. Enter a name and select **Kids**, **Guest** or **Administrator**. Scroll to see more users.
-3. For Kids or Guest, choose individual live channels or select a group. Review your choices before saving. Press Right from the list to reach **Save channels**. You can edit the list later, including clearing it to block all channels.
-4. Choose **Watch** beside the user you want to hand the remote to. This makes that user the only one who can enter without the PIN. The first restricted user is unlocked by default. Check the name on Home before handing over the remote. To change viewers, use **Home → Switch user**.
-5. When you reopen the app, choose a user again. Locked users and **+ Add user** require the administrator PIN. An administrator can rename users, change the PIN and remove additional users in **Settings → Manage users**.
+**Already have a profile?** Your existing lock stays in place after the update. Open your administrator profile and go to **Settings → Manage users → Edit** beside your name. Uncheck **Require PIN to open** and choose **Save**. If this is the only profile, Couch Fern opens it automatically and hides **Switch user** on Home. A saved admin PIN still protects user management when you enter without a PIN.
+
+**Setting up a new TV?** Choose **+ Add user**, enter your name and choose **Save without PIN** or check **Require PIN to open** and set a four-digit PIN. To turn a lock back on later, use the same **Edit** screen.
+
+**Sharing this TV?** With multiple profiles, Couch Fern opens the Users screen. Anyone with the remote can open any unlocked profile. An unlocked administrator gives everyone access to all channels and settings, including children and guests. Keep administrators locked if you need parental controls. Lock any other profiles with channel lists you want to keep private.
+
+1. Open **Settings → Manage users → Add user**. Enter a name and select **Kids**, **Guest** or **Administrator**. Choose **Require PIN to open** separately for each profile. Additional administrators start with the lock selected.
+2. For Kids or Guest, choose individual live channels or select a group. Press Right from the list to reach **Save channels**. If Couch Fern asks about an unlocked administrator, choose **Lock administrators** or **Keep unlocked**. You can change these choices later.
+3. When adding a second user without a saved PIN, set a four-digit admin PIN. This shared PIN protects locked profiles and user management. Keep it safe. There is no email reset.
+4. Use **Watch** beside Kids or Guest to start their session. Switching viewers leaves saved locks unchanged. Confirm the name on Home before handing over the remote. Choose **Home → Switch user** to change profiles.
 
 Users share the saved services on this installation. Each user has separate favorites and viewing history. Kids and Guests see approved live channels in Home, Guide, Live TV and search. They cannot change account settings or access movies, series, catch-up or recordings. Existing Kids mode settings carry over as Parent and Kids.
 
@@ -84,7 +91,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.17 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.18 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
