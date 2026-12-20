@@ -1,22 +1,23 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.24 · Demo only**
+**Test build 0.1.25 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Install 0.1.24
+## Install 0.1.25
 
-1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.23, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.24, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
 2. Check that Fire TV identifies **Couch Fern (test)**. Select **Install** or **Update**. Open Couch Fern from the apps list if there is no **Open** button.
 3. If the **Users** screen shows only **+ Add user**, set up the first administrator yourself before handing over the remote. If you previously set up Kids mode, select **Parent** with your existing PIN or choose **Kids**.
-4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.24**. If you need to set up a service, you can choose **Try demo**.
+4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.25**. If you need to set up a service, you can choose **Try demo**.
 
 ## Gridiron football replays
 
 1. Choose an administrator profile. From the setup screen you can choose **Try demo**. Select **Gridiron** in the sidebar below **Guide**. Kids and Guest profiles cannot open this section.
-2. Use **Search Gridiron** for a team or matchup. Narrow the results by **League** and **Season**. **With players** lists games with saved replay links. Switch to **All listings** for the full archive, including entries without a player.
-3. Select a matchup and choose **Watch full game** or **Watch condensed**. Some games have individual parts. **More sources** lets you choose a specific player. When a full game fails to open, the app can try one other eligible full replay. It never switches you to a condensed game.
-4. Press **Select** or **Play/Pause** to control playback. If the provider needs another action, use **Up** or **Down** to move between its controls and **Select** to activate one. **Left** and **Right** seek where supported. **Back** returns to the game.
+2. Choose **NFL**, **College** or **Super Bowls** across the top. Use **Teams** to look up a team by name or abbreviation. The search box also accepts matchups, seasons and weeks. **Home** in this row returns to the Gridiron catalog.
+3. **With players** shows games with saved replay links. Switch to **All listings** to include games without a player. For those games, the page shows **No replay link yet** and offers a way back to the results.
+4. Select a matchup. The team colors, date and replay type identify the game. The source panel shows the selected replay and provider. Choose **Watch now** to start it. **Watch condensed** and **Try another source** appear when available. If a full game fails to open, Couch Fern can try one other eligible full replay. It never switches to a condensed game automatically.
+5. Press **Select** or **Play/Pause** to control playback. If the provider needs another action, use **Up** or **Down** to move between its controls and **Select** to activate one. **Left** and **Right** seek where supported. **Back** returns to the game. Press **Back** again to return to your results.
 
 ### How the replay catalog updates
 
@@ -75,7 +76,7 @@ Home and Settings no longer show how many server connections are in use. Your se
 
 The version installed at the start of an update controls the installation. This build of Couch Fern sends the verified app directly to a Fire TV installation session. You still confirm the update on the TV. Check the installed version after reopening Couch Fern. Each TV updates separately.
 
-If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.21 to 0.1.24 still needs a physical Fire TV test.
+If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.24 to 0.1.25 still needs a physical Fire TV test.
 
 ## Manage temporary storage
 
@@ -143,7 +144,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.24 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.25 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
