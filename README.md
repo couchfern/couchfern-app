@@ -1,15 +1,23 @@
 # Couch Fern for Fire TV
 
-**Test build 0.1.18 · Demo only**
+**Test build 0.1.19 · Demo only**
 
 For Fire OS 6 or later on devices that support Android apps. This APK does not run on Vega OS.
 
-## Install 0.1.18
+## Install 0.1.19
 
-1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.17, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
+1. Keep **Couch Fern (test)** and its data on the TV. From 0.1.18, try **Settings → Check for updates**. If the installed version stays the same, check free space first, then use **Downloader → Home → 9337910** for this upgrade. You can also use [app.apk](https://github.com/couchfern/couchfern-app/releases/latest/download/app.apk).
 2. Check that Fire TV identifies **Couch Fern (test)**. Select **Install** or **Update**. Open Couch Fern from the apps list if there is no **Open** button.
 3. If the **Users** screen shows only **+ Add user**, set up the first administrator yourself before handing over the remote. If you previously set up Kids mode, select **Parent** with your existing PIN or choose **Kids**.
-4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.18**. If you need to set up a service, you can choose **Try demo**.
+4. Open the administrator profile, then **Settings → Check for updates**. Confirm version **0.1.19**. If you need to set up a service, you can choose **Try demo**.
+
+## Choose a server
+
+Open **Server login**. Move right from **Server address** to **Servers**, then select **Wheels**. Couch Fern shows the name and moves to **Username**. You can select **Wheels** again to reopen the list and choose **Enter address manually**. Switching servers clears the unsaved login fields.
+
+**Wheels uses HTTP.** Anyone who can read the network traffic could see a username and password sent to that server. The address can be read from the APK. No account, channels or subscription come with this shortcut. Use **Try demo** for playback testing.
+
+**Set default** is optional. It remembers the server selection on this device. **Forget default** removes that preference and keeps saved accounts. These controls have passed simulated remote tests and still need a physical Fire TV test.
 
 Home and Settings no longer show how many server connections are in use. Your service still controls its connection limit.
 
@@ -17,7 +25,7 @@ Home and Settings no longer show how many server connections are in use. Your se
 
 The version installed at the start of an update controls the installation. This build of Couch Fern sends the verified app directly to a Fire TV installation session. You still confirm the update on the TV. Check the installed version after reopening Couch Fern. Each TV updates separately.
 
-If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.17 to 0.1.18 still needs a physical Fire TV test.
+If your TV reports a problem, keep the app installed. You can share the version and installer code without sharing account details. For a storage error, try freeing space by clearing other apps’ caches. If Fire TV gives no result, allow up to 90 seconds and recheck the installed version. The update from 0.1.18 to 0.1.19 still needs a physical Fire TV test.
 
 ## Manage temporary storage
 
@@ -55,12 +63,6 @@ Users share the saved services on this installation. Each user has separate favo
 
 New channels need approval, even in a group you selected. Channels marked as adult or in recognized adult categories are excluded. Providers can mislabel channels and live programming can change. Choose channels you trust. These controls apply inside Couch Fern on this TV only.
 
-## Choose a saved server
-
-On the **Server login** form, open **Servers** beside the address to pick a saved server or enter an address manually. To remember a shortcut, enter a name and a server address once, open **Servers** and choose **Set default**. Future sign-in forms will fill in the name and address on that device. Enter the username and password separately. Use **Forget default** to remove the shortcut. This leaves any saved accounts in place.
-
-The demo includes no private server preset. Use **Try demo** for playback. These controls have passed simulated remote tests and still need a physical Fire TV test.
-
 ## Check the first few seconds of a channel
 
 Choose **Try demo** and leave **Rewind live TV** on. In **Live TV**, select a channel and watch the preview for 15 seconds. Press Select again for full screen, then switch channels with Down and watch another 15 seconds.
@@ -91,7 +93,7 @@ Choose **Try demo**. Leave **Stream format** on **Automatic** and **Rewind live 
 
 ## Check the new update screen
 
-Once 0.1.18 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
+Once 0.1.19 is installed, open **Settings → Check for updates** again. If you are current, you will see your version and a confirmation. When a newer build is available, compare the two versions and check the download size before deciding. Fire OS still shows the final install prompt.
 
 ## Try the Guide with the remote
 
