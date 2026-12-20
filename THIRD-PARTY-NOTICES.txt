@@ -333,6 +333,7 @@ Apache 2.0 license texts are included in this file.
 
 Xamarin.AndroidX.Activity 1.13.0.1 | MIT AND Apache-2.0
 Xamarin.AndroidX.Core 1.19.1 | MIT AND Apache-2.0
+Xamarin.AndroidX.WebKit 1.18.0 | MIT AND Apache-2.0
 Xamarin.AndroidX.Annotation 1.11.0 | MIT AND Apache-2.0
 Xamarin.AndroidX.Annotation.Experimental 1.6.0.1 | MIT AND Apache-2.0
 Xamarin.AndroidX.Annotation.Jvm 1.11.0 | MIT AND Apache-2.0
